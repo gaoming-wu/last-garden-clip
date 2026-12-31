@@ -1,0 +1,4 @@
+# ElevenLabs eleven_v4, voice "Laura" (FGY2WhTYpPnrIDTdsKH5): young, sassy, social-media read.
+# tts say --voice FGY2WhTYpPnrIDTdsKH5 --text-file pitch.txt --out laura.mp3
+# where pitch.txt holds only the line below (these comment lines were not sent).
+Wait... fiancé number THREE? Watch the full series on Reel.AI. Just search "Reel.AI" in your app store!

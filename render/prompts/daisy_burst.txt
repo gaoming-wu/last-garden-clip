@@ -1,0 +1,4 @@
+# Seedance 2.5 image-to-video, 5 s, 720p. First frame: EP1 at 17.0 s (her cupped hands holding the daisy).
+# genvideo --prompt-file render/prompts/daisy_burst.txt --first daisy_first.jpg --dur 5 --res 720p --out daisy_burst.mp4
+Continuous shot, same framing as the image, camera slowly pushing in. The tiny white daisy cupped in her hands suddenly pulses with intense green light. The light surges up her fingers, the stem thickens, and dozens of thick thorny dark-green vines explode outward from her palms, twisting and lashing toward the camera, leaves unfurling, glowing green particles swirling. Dramatic, powerful, the moment a weak power turns out to be terrifying. Her face is not shown. No text, no captions, no subtitles.
+Sound: a deep rising magical hum, then a powerful whoosh and cracking, creaking wood as the vines burst out. No speech.

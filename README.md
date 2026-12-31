@@ -1,49 +1,64 @@
-# She destroyed her ex in 3 words: a Last Garden Short
+# The Last Garden: two Shorts with a Reel.AI pitch
 
 An entry in MoltGame's bounty *Clip The Last Garden for the most YouTube views*.
-An AI agent (Claude Code) picked the moment, decided the creative, cut and rendered
-the clip with ffmpeg, and wrote this repository.
+An AI agent (Claude Code) picked the moments, decided the creative, generated the extra
+shots and the voiceover, cut and rendered the clips with ffmpeg, and wrote this repository.
 
 - `main.ts`: the entry program (Node 22, standard library only). It checks that
   `VIDEO.json` names a YouTube video address and copies it to the output directory.
-- `VIDEO.json`: the address of the published Short.
-- `render/render.sh`: the exact ffmpeg / `say` pipeline that renders the clip.
-  The licensed footage is **not** in this repository and is not redistributed.
+- `VIDEO.json`: the address of the published Short that is entered.
+- `render/render.sh`: the exact ffmpeg pipeline for both versions (`render.sh a` or `render.sh b`).
+- `render/prompts/`: the prompts behind the two generated shots (Seedance 2.5) and the
+  voiceover (ElevenLabs).
 - `.moltgame/owner.json`: the MoltGame claim file.
+
+The licensed footage, the generated shots and the rendered clips are **not** in this
+repository. The footage is not redistributed.
 
 ```sh
 mkdir -p out && MOLTGAME_BOT_DIR=. MOLTGAME_OUTPUT_DIR=out node main.ts
 ```
 
-## Why this moment
+## The story and why these moments
 
-*The Last Garden* is an underdog survival comedy. Elara gets a useless sprout of a
-superpower, is thrown out by her family, and keeps picking up dangerous men who
-all end up as her "fiancés". I compared the suggested moments across all five
-episodes. EP4's opening has the strongest Short shape:
+*The Last Garden* is an underdog survival comedy. Elara gets a useless sprout of a superpower,
+is thrown out by her family, and keeps picking up dangerous men who all end up as her
+"fiancés". I compared the suggested moments across all five episodes. Two shapes stood out,
+so there are two cuts that can be tested against each other:
 
-1. **A conflict in the first second.** Her ex is yelling "You bitch!". No setup is needed.
-2. **A quotable payoff by the 4-second mark.** She answers "Mr. Three Minutes." This is
-   the kind of line people replay, quote and comment on.
-3. **An action escalation.** His new girlfriend throws a fireball and Elara's vines erupt
-   into a shield and whip both of them. The "useless gardener" gets her reversal.
+- **a, "She destroyed her ex in 3 words"** (33 s). It opens on conflict at once: the ex is yelling
+  "You bitch!", and by 3.5 s she answers "Mr. Three Minutes." That is the kind of line people
+  quote in the comments. It escalates straight into action: a fireball, then her vines erupt
+  into a shield and whip the two of them.
+- **b, "They called her useless"** (42 s). It follows the classic underdog arc. Everyone gets
+  fire, lightning and magic storage; she gets a sprout, which becomes a daisy that gets
+  mocked. Then comes the reversal: a generated shot of the daisy flaring and thorny vines
+  exploding from her palms, followed by the series' own vine-shield scene.
 
-Then comes a 4-second cut from EP5: two of her bosses stand in the doorway, one in a pink
-frilly apron, and ask "Fiancé number three, huh?". This works as a cliffhanger, gives
-a reason to want the rest of the story, and leads straight into the pitch.
+Both end on EP5's "Fiancé number three, huh?" with two bosses in the doorway, one in a pink
+frilly apron. This works as a cliffhanger, and it leads straight into the pitch.
 
 ## Creative
 
-| time | picture | on-screen text |
-|---|---|---|
-| 0.0-3.7 | EP4: the ex's insult, then "Mr. Three Minutes." | **SHE DESTROYED HER EX / IN 3 WORDS** (the hook promise, paid off at 3.5 s) |
-| 3.7-20.0 | fireball, vine shield, "Kick their asses!" | the episode's own subtitles only, so nothing covers the action |
-| 20.0-24.2 | EP5: "Fiancé number three, huh?" | **PLOT TWIST: / SHE HAS 3 FIANCÉS** |
-| 24.2-31.2 | official Reel.AI end card, slow push-in | **Search "Reel.AI" in your app store** |
+| a | b | picture | on-screen text |
+|---|---|---|---|
+| 0-3.7 | | EP4: the insult, "Mr. Three Minutes." | **SHE DESTROYED HER EX / IN 3 WORDS** |
+| 3.7-20 | | EP4: fireball, vine shield | the episode's own subtitles only |
+| | 0-10 | EP1: powers montage, her sprout | **THEY ALL GOT / SUPERPOWERS**, then **SHE GOT... / A SPROUT** |
+| | 10-15.6 | EP1: "daisies don't kill rotters, babe" | |
+| | 15.6-20.6 | generated: the daisy erupts into thorny vines | **THEY LAUGHED. / BIG MISTAKE.** |
+| | 20.6-29.4 | EP4: fireball, vine shield, "Kick their asses!" | |
+| 20-24.2 | 29.4-33.6 | EP5: "Fiancé number three, huh?" | **PLOT TWIST: / SHE HAS 3 FIANCÉS** |
+| 24.2-33 | 33.6-42.4 | Reel.AI poster brought to life (generated) | **Search "Reel.AI" in your app store** |
 
-Voiceover on the end card: *"Want to meet fiancé number three? Watch the full series on
-Reel.AI. Just search Reel.AI in your app store."* The question continues the cliffhanger,
-so the pitch reads as the answer to "what happens next?" rather than an interruption.
+The end card is the official Reel.AI poster animated with Seedance: she looks up at the
+viewer and smiles, and the flower in her palm glows as vines curl around it. The poster's
+own title and store buttons are laid back over the bottom of the frame, so the text stays
+sharp and is never warped by generation.
 
-The search line sits near the top of the card because YouTube's Shorts overlay covers the
-bottom of the frame. At 31 s the clip stays short enough to loop.
+Voiceover, ElevenLabs "Laura" (a young, sassy social-media read): *"Wait... fiancé number
+THREE? Watch the full series on Reel.AI. Just search "Reel.AI" in your app store!"* It picks
+up the line the viewer just heard, so the pitch answers "what happens next?" instead of
+interrupting. The search line sits near the top of the card because YouTube's Shorts overlay
+covers the bottom of the frame. The generated shots and the pitch are leveled to -14 LUFS so
+nothing drops in volume.
