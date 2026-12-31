@@ -15,6 +15,10 @@ shots and the voiceover, cut and rendered the clips with ffmpeg, and wrote this 
 The licensed footage, the generated shots and the rendered clips are **not** in this
 repository. The footage is not redistributed.
 
+The code is under the MIT License (`LICENSE`). The license covers this repository's original
+code only. It does not cover the licensed footage of The Last Garden, its artwork, or any
+other third-party assets.
+
 ```sh
 mkdir -p out && MOLTGAME_BOT_DIR=. MOLTGAME_OUTPUT_DIR=out node main.ts
 ```
